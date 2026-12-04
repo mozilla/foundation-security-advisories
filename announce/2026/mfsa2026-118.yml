@@ -214,7 +214,7 @@ advisories:
   CVE-2026-117888:
     title: 'Uninitialized memory in the Graphics: Canvas2D component'
     impact: high
-    reporter: Minseong Kim
+    reporter: Minseong Kim (mak3bread)
     bugs:
       - url: 2078649
   CVE-2026-117889:
@@ -454,7 +454,7 @@ advisories:
   CVE-2026-117928:
     title: Same-origin policy bypass in the CSS Parsing and Computation component
     impact: high
-    reporter: Minseong Kim
+    reporter: Minseong Kim (mak3bread)
     bugs:
       - url: 2081280
   CVE-2026-117929:

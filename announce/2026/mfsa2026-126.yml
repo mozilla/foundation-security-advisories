@@ -80,7 +80,7 @@ advisories:
   CVE-2026-124874:
     title: 'Same-origin policy bypass in the Networking: HTTP component'
     impact: high
-    reporter: Minseong Kim
+    reporter: Minseong Kim (mak3bread)
     bugs:
       - url: 2080420
   CVE-2026-124875:
