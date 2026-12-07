@@ -1008,6 +1008,7 @@ names:
 - name: Yaksh Bariya
   bugs: [1868314]
   date: 2024-02-06
+  url: https://thunders.website
 - name: Andrew McCreight [:mccr8]
   bugs: [1877879]
   date: 2024-02-06
