@@ -1,0 +1,239 @@
+## mfsa2026-137.yml
+announced: December 08, 2026
+impact: high
+fixed_in:
+- Firefox ESR 115.47
+title: Security Vulnerabilities fixed in Firefox ESR 115.47
+advisories:
+  CVE-2026-135513:
+    title: 'Sandbox escape due to use-after-free in the Networking: HTTP component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2078992
+  CVE-2026-124866:
+    title: Use-after-free in the Layout component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2078993
+  CVE-2026-147025:
+    title: 'Incorrect boundary conditions in the Networking: Cache component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2079409
+  CVE-2026-147026:
+    title: 'Uninitialized memory in the Graphics: CanvasWebGL component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2081261
+  CVE-2026-147027:
+    title: Use-after-free in the SVG component
+    impact: high
+    reporter: OpenAI Codex Security (kylebot)
+    bugs:
+      - url: 2082015
+  CVE-2026-147028:
+    title: 'Sandbox escape due to invalid pointer in the Storage: IndexedDB component'
+    impact: high
+    reporter: OpenAI Codex Security (kylebot)
+    bugs:
+      - url: 2082043
+  CVE-2026-147029:
+    title: Use-after-free in the Layout component
+    impact: high
+    reporter: OpenAI Codex Security (kylebot)
+    bugs:
+      - url: 2082113
+  CVE-2026-147030:
+    title: 'Sandbox escape due to use-after-free in the Networking: Cache component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2084718
+  CVE-2026-147031:
+    title: Incorrect boundary conditions in the Web Audio component
+    impact: high
+    reporter: Massimo Palozzi
+    bugs:
+      - url: 2087643
+  CVE-2026-147032:
+    title: Use-after-free in the SVG component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2088656
+  CVE-2026-147033:
+    title: Use-after-free in the JavaScript Engine component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2089670
+  CVE-2026-147034:
+    title: Incorrect boundary conditions in the SVG component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2089674
+  CVE-2026-147035:
+    title: 'Use-after-free in the Layout: Block and Inline component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2089689
+  CVE-2026-147036:
+    title: Use-after-free in the CSS Parsing and Computation component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2089778
+  CVE-2026-147037:
+    title: Incorrect boundary conditions in the Audio/Video component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090077
+  CVE-2026-147038:
+    title: Use-after-free in the Layout component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090116
+  CVE-2026-147039:
+    title: 'Use-after-free in the DOM: Service Workers component'
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090122
+  CVE-2026-147040:
+    title: Use-after-free in the CSS Parsing and Computation component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090136
+  CVE-2026-147041:
+    title: Sandbox escape due to incorrect boundary conditions in the Console component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090149
+  CVE-2026-147042:
+    title: Frame poisoning in the Layout component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090165
+  CVE-2026-147043:
+    title: Invalid pointer in the XPConnect component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090586
+  CVE-2026-147044:
+    title: Invalid pointer in the Layout component
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2090670
+  CVE-2026-147045:
+    title: 'Sandbox escape in the Graphics: WebRender component'
+    impact: high
+    reporter: Farhad Sajid Barbhuiya
+    bugs:
+      - url: 2090809
+  CVE-2026-147046:
+    title: Use-after-free in the Layout component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2091877
+  CVE-2026-147047:
+    title: 'Sandbox escape due to incorrect boundary conditions in the Graphics: WebRender component'
+    impact: high
+    reporter: Oskar L
+    bugs:
+      - url: 2092767
+  CVE-2026-147048:
+    title: 'Use-after-free in the Layout: Grid component'
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2082180
+      - url: 2090162
+      - url: 2090163
+      - url: 2093673
+  CVE-2026-147049:
+    title: 'Incorrect boundary conditions in the DOM: Editor component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2093721
+  CVE-2026-147050:
+    title: 'Privilege escalation due to incorrect boundary conditions in the Networking: HTTP component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2094165
+  CVE-2026-147051:
+    title: 'Use-after-free in the DOM: Navigation component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2094167
+  CVE-2026-147052:
+    title: Incorrect boundary conditions in the Layout component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2094168
+  CVE-2026-147053:
+    title: Use-after-free in the XSLT component
+    impact: high
+    reporter: Jacolon Walker
+    bugs:
+      - url: 2095001
+  CVE-2026-147054:
+    title: Privilege escalation in the Networking component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2095086
+  CVE-2026-147055:
+    title: 'Sandbox escape due to invalid pointer in the Storage: IndexedDB component'
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2095494
+  CVE-2026-147056:
+    title: 'Use-after-free in the Layout: Images, Video, and HTML Frames component'
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2095630
+  CVE-2026-147057:
+    title: 'Incorrect boundary conditions in the JavaScript Engine: JIT component'
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2095633
+  CVE-2026-147058:
+    title: 'Undefined behavior in the JavaScript Engine: JIT component'
+    impact: high
+    reporter: OpenAI Security Research
+    bugs:
+      - url: 2095733
+  CVE-2026-147059:
+    title: Incorrect boundary conditions in the CSS Parsing and Computation component
+    impact: high
+    reporter: Mozilla
+    bugs:
+      - url: 2096565
+  CVE-2026-147060:
+    title: 'Use-after-free in the Graphics: WebRender component'
+    impact: moderate
+    reporter: Oskar L
+    bugs:
+      - url: 2093770
+
