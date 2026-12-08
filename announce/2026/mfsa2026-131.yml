@@ -267,55 +267,55 @@ advisories:
   CVE-2026-135543:
     title: Invalid pointer in the Networking component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090113
   CVE-2026-135544:
     title: 'Invalid pointer in the DOM: Navigation component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090118
   CVE-2026-135545:
     title: 'Invalid pointer in the DOM: Editor component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090123
   CVE-2026-135546:
     title: 'Privilege escalation due to incorrect boundary conditions in the Layout: Text and Fonts component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090147
   CVE-2026-135547:
     title: 'Sandbox escape due to incorrect boundary conditions in the DOM: Networking component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090172
   CVE-2026-135548:
     title: Use-after-free in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090182
   CVE-2026-135549:
     title: Use-after-free in the XSLT component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090289
   CVE-2026-135550:
     title: 'Invalid pointer in the Audio/Video: Web Codecs component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090592
   CVE-2026-135551:
     title: Use-after-free in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090620
   CVE-2026-135552:
@@ -661,13 +661,13 @@ advisories:
   CVE-2026-135608:
     title: Frame poisoning in the Layout component
     impact: low
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090109
   CVE-2026-135609:
     title: 'Frame poisoning in the DOM: Core & HTML component'
     impact: low
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090126
 

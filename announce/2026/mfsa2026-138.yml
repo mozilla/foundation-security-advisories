@@ -152,55 +152,55 @@ advisories:
   CVE-2026-147037:
     title: Incorrect boundary conditions in the Audio/Video component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090077
   CVE-2026-147069:
     title: Use-after-free in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090108
   CVE-2026-147038:
     title: Use-after-free in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090116
   CVE-2026-147039:
     title: 'Use-after-free in the DOM: Service Workers component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090122
   CVE-2026-147040:
     title: Use-after-free in the CSS Parsing and Computation component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090136
   CVE-2026-147041:
     title: Sandbox escape due to incorrect boundary conditions in the Console component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090149
   CVE-2026-147042:
     title: Frame poisoning in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090165
   CVE-2026-147043:
     title: Invalid pointer in the XPConnect component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090586
   CVE-2026-147044:
     title: Invalid pointer in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090670
   CVE-2026-147070:
@@ -260,7 +260,7 @@ advisories:
   CVE-2026-147048:
     title: 'Use-after-free in the Layout: Grid component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2082180
       - url: 2090162
@@ -275,7 +275,7 @@ advisories:
   CVE-2026-147076:
     title: Use-after-free in the Layout component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090167
       - url: 2090169
@@ -336,55 +336,55 @@ advisories:
   CVE-2026-147079:
     title: 'Use-after-free in the Layout: Text and Fonts component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095608
   CVE-2026-147080:
     title: 'Use-after-free in the Graphics: ImageLib component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095610
   CVE-2026-147056:
     title: 'Use-after-free in the Layout: Images, Video, and HTML Frames component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095630
   CVE-2026-147057:
     title: 'Incorrect boundary conditions in the JavaScript Engine: JIT component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095633
   CVE-2026-147058:
     title: 'Undefined behavior in the JavaScript Engine: JIT component'
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095733
   CVE-2026-147081:
     title: Invalid pointer in the SVG component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095734
   CVE-2026-147082:
     title: Incorrect boundary conditions in the JavaScript Engine component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095735
   CVE-2026-147083:
     title: Use-after-free in the CSS Parsing and Computation component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095755
   CVE-2026-147084:
     title: Incorrect boundary conditions in the Memory Allocator component
     impact: high
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2095624
       - url: 2095627
@@ -620,13 +620,13 @@ advisories:
   CVE-2026-147135:
     title: 'Frame poisoning in the Layout: Flexbox component'
     impact: low
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090088
   CVE-2026-147136:
     title: Frame poisoning due to invalid pointer in the Layout component
     impact: low
-    reporter: OpenAI Security Research
+    reporter: OpenAI Codex Security (sy1vi3)
     bugs:
       - url: 2090117
   CVE-2026-147137:
