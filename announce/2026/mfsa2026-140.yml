@@ -30,13 +30,20 @@ advisories:
     description: Thunderbird treated e-mail addresses in parts of an S/MIME certificate that name constraints do not cover as belonging to the certificate's owner. The holder of a name-constrained intermediate certificate could use this to make signed messages appear validly signed by an address outside the permitted domain. Thunderbird could also choose the attacker's certificate when encrypting messages to that address.
     bugs:
       - url: 2090726
+  CVE-2026-147717:
+    title: Denial-of-service via malformed S/MIME message
+    impact: moderate
+    reporter: Max Emig
+    description: Processing a malformed S/MIME message whose multipart/signed body contained no child parts caused a null pointer dereference in the MIME processing code, leading to an unexploitable crash without user interaction. This could have been used as a denial-of-service attack, as the crash recurred on every restart until the message was deleted both locally and on the server. In other email clients, such a message could appear to be normal, with visible content and no remnants of the malformed signature.
+    bugs:
+      - url: 2099544
   CVE-2026-147705:
     title: Incorrect "From " escaping when writing messages to local mbox folders
     impact: moderate
     reporter: 007bsd
     description: When Thunderbird wrote a message with LF line endings to a local mbox folder, for example during folder compaction, a body line beginning with "From " could be stored without escaping. After the folder was later reindexed, the rest of the message was treated as a separate message, with headers and internal message flags chosen by the sender. The sender could use this to make a message look like a feed article, which caused its remote content to load even when remote content was blocked.
     bugs:
-      - url: 1995450
+      - url: 2097699
   CVE-2026-147706:
     title: Responses to encrypted calendar invitations were sent unencrypted
     impact: moderate
